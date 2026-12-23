@@ -1,0 +1,16 @@
+{
+  "name": "Chamla Health",
+  "short_name": "Chamla Health",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e7a6d",
+  "icons": [
+    {
+      "src": "IMG-20261223-WA2172.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
