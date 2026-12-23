@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087e8b">
+<title>Chamla Health - Doctor Finder</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f8fa;
+ color:#18343b;
+}
+header{
+ background:#087e8b;
+ color:white;
+ padding:24px 18px;
+ border-radius:0 0 22px 22px;
+}
+header h1{margin:0;font-size:27px}
+header p{margin:8px 0 0}
+.container{padding:18px}
+.search{
+ width:100%;
+ padding:15px;
+ border:1px solid #ddd;
+ border-radius:12px;
+ font-size:16px;
+ margin:12px 0 20px;
+}
+h2{font-size:20px}
+.categories{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:10px;
+}
+.category{
+ background:white;
+ padding:17px 10px;
+ border-radius:12px;
+ text-align:center;
+ border:1px solid #e2eeee;
+ font-weight:bold;
+}
+.empty{
+ background:white;
+ padding:25px 15px;
+ border-radius:14px;
+ text-align:center;
+ margin-top:15px;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#667;
+ font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Chamla Health</h1>
+<p>Apne ilaqe ka doctor ab aapke mobile par!</p>
+<p>چملا کے ڈاکٹروں کی تلاش</p>
+</header>
+
+<div class="container">
+
+<input class="search" id="search"
+placeholder="Doctor ka naam search karein...">
+
+<h2>Doctor Categories</h2>
+
+<div class="categories">
+<div class="category">General Physician</div>
+<div class="category">Child Specialist</div>
+<div class="category">Heart Specialist</div>
+<div class="category">Dentist</div>
+<div class="category">Gynecologist</div>
+<div class="category">Eye Specialist</div>
+</div>
+
+<h2>Available Doctors</h2>
+
+<div class="empty">
+<h3>Doctors ki listing jald aa rahi hai!</h3>
+<p>Hum Chamla ke doctors ki verified information jama kar rahe hain.</p>
+</div>
+
+</div>
+
+<footer>
+Chamla Health © 2026
+<br>
+Healthcare Directory - Chamla, Buner, KPK
+</footer>
+
+</body>
+</html>
